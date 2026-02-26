@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+#root h1 {
+  display: flex;
+  margin-left: 10px;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+#root h2 {
+  font-size: 25px;
+  font-weight: 700;
+  margin-right: 20px;
+  flex-direction: column;
+}
+
+.recent-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px;
+  gap: 30px;
+}
+
+.recent-container button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #fff;
+  border: none;
+  background-color: grey;
+}
+
+.recent-container button:hover {
+  background-color: hsla(176, 64%, 37%, 0.915);
+}
+
+.recent-container button:active {
+  transform: scale(0.98);
+}
+
+.score-list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  text-decoration: none;
+  margin: 20px;
+  border: 5px solid black;
+}
+
+.score-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  text-decoration: none;
+  list-style: none;
+}
+
+.score-list li:nth-child(odd) {
+  background-color: #fff;
+}
+
+.score-list li:nth-child(even) {
+  background-color: #12316125;
+}
+
+#root form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+#root form input {
+  padding: 10px;
+  width: 500px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#root form button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #fff;
+  border: none;
+  background-color: grey;
+  margin-left: 400px;
+}
+
+#root form input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+#root form button:hover {
+  background-color: hsl(176, 64%, 37%);
+}
+
+#root form h3 {
+  font-size: 30px;
+  font-weight: 800;
+}
